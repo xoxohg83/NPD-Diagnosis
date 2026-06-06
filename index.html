@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>XO · WOW — Brief to Shelf Diagnostic</title>
+<title>AIscent Co. — Brief to Shelf Diagnostic</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -171,7 +171,7 @@ html,body{height:100%;background:var(--ink);color:var(--white);font-family:'DM S
   <div class="sp-glow-a"></div><div class="sp-glow-b"></div>
   <button class="sp-contact-btn" onclick="goTo('contact')">Contact ↗</button>
   <div class="sp-top anim-up">
-    <div class="sp-eyebrow">XO <span>·</span> WOW &nbsp;·&nbsp; NPD Agility</div>
+    <div class="sp-eyebrow">AIscent <span>·</span> Co &nbsp;·&nbsp; NPD Agility</div>
     <div class="sp-diag-title">Brief<br>to <em>Shelf</em><br>Diagnostic</div>
     <div class="sp-diag-sub">How fast is your NPD pipeline — really?</div>
     <div class="sp-rule"></div>
@@ -256,16 +256,16 @@ html,body{height:100%;background:var(--ink);color:var(--white);font-family:'DM S
 <!-- ══ CONTACT ══ -->
 <div id="screen-contact" class="screen">
   <div class="ct-top anim-up">
-    <div class="ct-mark">XO<span>·</span>WOW</div>
-    <div class="ct-role">NPD Agility · Brand Strategy · Stockholm</div>
+    <div class="ct-mark">AIscent<span>·</span>Co</div>
+    <div class="ct-role">NPD Agility · AI-Powered Beauty Strategy · Stockholm</div>
   </div>
-  <a class="ct-row" href="tel:+46701234567"><div class="ct-type">Phone</div><div class="ct-val">+46 70 123 45 67</div><div class="ct-arr">›</div></a>
-  <a class="ct-row" href="mailto:xo@wowconsultancy.com"><div class="ct-type">Email</div><div class="ct-val">xo@wowconsultancy.com</div><div class="ct-arr">›</div></a>
-  <a class="ct-row" href="https://wowconsultancy.com" target="_blank"><div class="ct-type">Web</div><div class="ct-val">wowconsultancy.com</div><div class="ct-arr">›</div></a>
-  <a class="ct-row" href="https://instagram.com/xo.wow" target="_blank"><div class="ct-type">Instagram</div><div class="ct-val">@xo.wow</div><div class="ct-arr">›</div></a>
-  <a class="ct-row" href="https://linkedin.com/in/xowow" target="_blank"><div class="ct-type">LinkedIn</div><div class="ct-val">XO WOW Consultancy</div><div class="ct-arr">›</div></a>
+  <a class="ct-row" href="tel:+46735997599"><div class="ct-type">Phone</div><div class="ct-val">+46 73 599 75 99</div><div class="ct-arr">›</div></a>
+  <a class="ct-row" href="mailto:xo@aiscent.co"><div class="ct-type">Email</div><div class="ct-val">xo@aiscent.co</div><div class="ct-arr">›</div></a>
+  <a class="ct-row" href="https://www.aiscent.co" target="_blank"><div class="ct-type">Web</div><div class="ct-val">www.aiscent.co</div><div class="ct-arr">›</div></a>
+  <a class="ct-row" href="https://instagram.com/aiscentco" target="_blank"><div class="ct-type">Instagram</div><div class="ct-val">@aiscentco</div><div class="ct-arr">›</div></a>
+  <!-- LinkedIn: add your URL when ready -->
   <a class="ct-book" href="https://calendar.app.google/A9XJwjdUaJMA2hcc7" target="_blank">Book 15-Min Pipeline Audit →</a>
-  <div class="ct-foot">XO · WOW · Stockholm · 2026</div>
+  <div class="ct-foot">AIscent Co. · Stockholm · 2026</div>
 </div>
 
 <!-- NAV -->
@@ -353,7 +353,7 @@ const QS=[
     {v:'mid',l:'6–9 months — agile, some parallel-path working already in place'},
     {v:'fast',l:'Under 6 months — ultra-speed, fast-beauty model'}
   ]},
-  {id:'miss',text:'How often does your brand miss a seasonal retail reset window?',opts:[
+  {id:'miss',text:'How often do your new products miss their intended seasonal launch window?',opts:[
     {v:'rarely',l:'Rarely — we land on shelf when planned'},
     {v:'sometimes',l:'1–2 times a year — painful and commercially costly'},
     {v:'often',l:'Almost every cycle — we are permanently playing catch-up'}
@@ -435,7 +435,7 @@ async function runAI(){
   const bMap={mkt:'Marketing brief incompleteness — R&D and Packaging cannot run in parallel',artwork:'Artwork iteration loops between Brand, Packaging and Legal',sourcing:'Supplier sourcing and MOQ negotiations started too late in the process',reg:'Regulatory and stability testing initiated only after formula is finalised'};
   const tMap={slow:'12–18 months',mid:'6–9 months',fast:'Under 6 months'};
   const mMap={rarely:'rarely',sometimes:'1–2 times a year',often:'almost every cycle'};
-  const sys=`You are XO·WOW, a beauty NPD agility consultant. Return ONLY valid compact JSON — no markdown, no backticks, no explanation.
+  const sys=`You are AIscent Co., a beauty NPD agility consultancy. Return ONLY valid compact JSON — no markdown, no backticks, no explanation.
 Real beauty NPD benchmarks: G2→G3 has only 19% on-time rate across 230 planned days. Marketing is the #1 delay function with 81% of G2 deadlines missed. Packaging structural investigations average 52 days late. Root cause of G2→G3 collapse is brief incompleteness. Missing a seasonal reset costs a brand a full cycle.`;
   const usr=`Bottleneck: ${bMap[answers.bottleneck]}. TTM target: ${tMap[answers.ttm]}. Misses windows: ${mMap[answers.miss]}.
 Return JSON: {"score":<integer 0-100 reflecting pipeline velocity — higher is faster/better>,"level":"<High Velocity|Moderate Risk|Urgent Action Required>","analysis":"<2-3 sentences diagnosing this specific bottleneck using real benchmark context — no generic advice>","pivot":"<2 sentences: one concrete parallel-path or structural fix specific to this bottleneck and beauty NPD>","weeks_saved":<integer 4-10>,"weeks_why":"<1 sentence on what recovering those weeks enables in terms of retail windows>","cta":"<12-16 words: a direct, confident invitation to look at their actual calendar together>"}`;
